@@ -8,7 +8,6 @@
 
 #define NUM_CHILDREN 8
 
-// Simulated I/O-bound work
 void io_task() {
     for (int i = 0; i < 100; i++) {
         usleep(10000); // sleep = I/O wait
